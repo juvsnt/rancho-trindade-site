@@ -1,0 +1,30 @@
+# Rancho Trindade Praia — site de demonstração
+
+Site estático (HTML, CSS e JavaScript puros), pensado primeiro para celular, para apresentar o Rancho Trindade Praia (Portal da Praia, Ilha Solteira-SP) ao proprietário.
+
+## Estrutura
+
+```
+index.html        página única
+css/style.css     estilos (paleta do logotipo: azul-marinho, laranja do sol, turquesa da água)
+js/main.js        galeria em tela cheia, faixa de fotos, mapa sob demanda
+img/              fotos (do Instagram @ranchotrindade_praia) e logo.svg
+robots.txt        bloqueia buscadores enquanto for demonstração
+.nojekyll         faz o GitHub Pages servir os arquivos como estão
+```
+
+## Seções
+
+Início com chamada para o WhatsApp · Galeria (faixa deslizante no celular, mosaico no computador, "Ver todas as fotos" por ambiente e foto em tela cheia com deslize) · Destaques · Estrutura e comodidades · Ocasiões · Avaliações reais do Google · Informações para reserva · Localização com mapa · Rodapé com redes.
+
+## Antes de virar site oficial
+
+1. Preencher os campos marcados em amarelo (capacidade, valores, horários, regras, banheiros, vagas).
+2. Confirmar os itens com a etiqueta "confirmar" (vieram de avaliações de hóspedes, não das fotos).
+3. Trocar as fotos por versões originais em alta resolução, se o proprietário tiver.
+4. Remover a faixa "Prévia", as marcações (`demo-only`, `fill`, `confirm`), a meta `robots noindex` em `index.html` e o `robots.txt`.
+
+## Publicar no GitHub Pages
+
+Repositório → Settings → Pages → Source: "Deploy from a branch" → Branch `main`, pasta `/ (root)`.
+Em contas gratuitas, o GitHub Pages só funciona com repositório público.
