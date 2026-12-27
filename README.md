@@ -31,3 +31,11 @@ Em contas gratuitas, o GitHub Pages só funciona com repositório público.
 
 ## Estatísticas de visitas
 O site usa o GoatCounter (sem cookies e sem contador visível). O painel fica em https://ranchotrindade.goatcounter.com e só o dono da conta vê.
+
+## Calendário de datas livres
+A seção "Datas livres" (`js/disponibilidade.js`) lê a aba **Reservas** de uma Planilha Google (colunas Entrada e Saída, uma linha por reserva) e mostra cada dia como livre ou ocupado. A coluna Observação nunca é lida pelo site.
+
+- O ID da planilha fica no atributo `data-sheet-id` da seção `#disponibilidade` em `index.html`. Para usar outra planilha (por exemplo, uma na conta do proprietário), basta trocar esse ID.
+- A planilha precisa estar com acesso "qualquer pessoa com o link pode ver".
+- Regra das datas: ficam ocupadas as noites da Entrada até a véspera da Saída. O dia da Saída aparece livre para a próxima entrada.
+- Se a planilha não carregar, o calendário mostra um aviso e o botão do WhatsApp continua funcionando.
