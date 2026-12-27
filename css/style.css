@@ -267,7 +267,7 @@ body.no-scroll{overflow:hidden}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 
-/* Regras da casa (5S) */
+/* Regras da casa */
 .rules{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.8rem}
 .rules li{display:flex;gap:1rem;align-items:flex-start;background:#fff;border-radius:var(--radius);padding:1.1rem 1.2rem;border:1px solid var(--line);box-shadow:var(--shadow)}
 .rule-n{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--sun);font-family:var(--font-title);font-weight:800;font-size:1.3rem}
