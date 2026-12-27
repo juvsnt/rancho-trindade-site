@@ -8,7 +8,7 @@ Site estático (HTML, CSS e JavaScript puros), pensado primeiro para celular, pa
 index.html        página única
 css/style.css     estilos (paleta do logotipo: azul-marinho, laranja do sol, turquesa da água)
 js/main.js        galeria em tela cheia, faixa de fotos, mapa sob demanda
-img/              fotos (do Instagram @ranchotrindade_praia) e logo.svg
+img/              fotos (das páginas do rancho no Facebook e no Instagram) e logo.svg
 robots.txt        bloqueia buscadores enquanto for demonstração
 .nojekyll         faz o GitHub Pages servir os arquivos como estão
 ```

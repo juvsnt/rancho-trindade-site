@@ -266,3 +266,12 @@ body.no-scroll{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* Regras da casa (5S) */
+.rules{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.8rem}
+.rules li{display:flex;gap:1rem;align-items:flex-start;background:#fff;border-radius:var(--radius);padding:1.1rem 1.2rem;border:1px solid var(--line);box-shadow:var(--shadow)}
+.rule-n{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--sun);font-family:var(--font-title);font-weight:800;font-size:1.3rem}
+.rules h3{margin:.1rem 0 .3rem;font-size:1.15rem}
+.rules h3 small{font-family:var(--font-body);font-weight:600;font-size:.75rem;color:var(--muted);margin-left:.35rem;letter-spacing:.02em}
+.rules p{margin:0;color:var(--ink);font-size:.98rem}
+@media (min-width:960px){.rules{grid-template-columns:repeat(5,1fr)}.rules li{flex-direction:column}}
