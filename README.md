@@ -28,3 +28,6 @@ Início com chamada para o WhatsApp · Galeria (faixa deslizante no celular, mos
 
 Repositório → Settings → Pages → Source: "Deploy from a branch" → Branch `main`, pasta `/ (root)`.
 Em contas gratuitas, o GitHub Pages só funciona com repositório público.
+
+## Estatísticas de visitas
+O site usa o GoatCounter (sem cookies e sem contador visível). O painel fica em https://ranchotrindade.goatcounter.com e só o dono da conta vê.
