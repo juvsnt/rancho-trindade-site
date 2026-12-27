@@ -28,7 +28,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--font-body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--white);padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom))}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--royal)}
 h1,h2,h3{font-family:var(--font-title);line-height:1.15;margin:0 0 .5em;color:var(--navy)}
 h2{font-size:clamp(1.7rem,5.5vw,2.4rem)}
@@ -199,6 +199,7 @@ body.hide-notes .fill,body.hide-notes .confirm,body.hide-notes .demo-only{displa
 .icon-btn svg{width:22px;height:22px}
 .sheet__bar h2{font-size:1.25rem;margin:0}
 .sheet .chips{padding:.5rem 0 .7rem}
+.sheet .chips a{text-decoration:none}
 .sheet section{padding:1.5rem 0 .5rem}
 .sheet h3{font-size:1.35rem}
 .grid-photos{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;list-style:none;padding:0;margin:0}
@@ -230,9 +231,7 @@ body.no-scroll{overflow:hidden}
   .amenities{grid-template-columns:1fr 1fr}
   .grid-photos{grid-template-columns:repeat(3,1fr)}
   .grid-photos li:nth-child(3n+1){grid-column:auto}
-  .grid-photos li:nth-child(5n+1){grid-column:span 2}
   .grid-photos li:nth-child(3n+1) img{aspect-ratio:4/3}
-  .grid-photos li:nth-child(5n+1) img{aspect-ratio:auto;height:100%}
   .topbar .btn span{display:inline}
 }
 @media (min-width:960px){
